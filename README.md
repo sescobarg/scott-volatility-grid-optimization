@@ -2,13 +2,13 @@
 
 ## Abstract
 
-This repository presents an academic numerical-optimization study for the valuation of European call options under the Scott stochastic volatility model. The project formulates the selection of the finite-difference computational grid as a discrete nonlinear optimization problem, where the objective is to reduce computational cost while preserving accuracy, stability and positivity of the explicit scheme.
+This repository presents a numerical-optimization research study for the valuation of European call options under the Scott stochastic volatility model. The work formulates the selection of the finite-difference computational grid as a discrete nonlinear optimization problem, where the objective is to reduce computational cost while preserving accuracy, stability and positivity of the explicit scheme.
 
 The implementation applies coordinate descent with binary search over the spatial grid dimensions. The temporal grid is derived from the stability restriction of the explicit finite-difference method, reducing the original three-variable integer problem to a two-variable search over the asset-price and variance dimensions.
 
 ## Research Context
 
-The work was developed as an academic university project in numerical optimization and computational finance. It is structured as a reproducible computational study with:
+The repository is structured as a reproducible computational research artifact in numerical optimization and computational finance. It includes:
 
 - A research paper in PDF format.
 - A presentation deck summarizing the methodology and results.
@@ -127,8 +127,8 @@ resultados_optimizacion_scott.png
 ## Main Files
 
 - `src/optimizacion_descenso_coordinado.py`: numerical implementation, finite-difference solver, stability verification, binary search and coordinate descent.
-- `docs/paper-optimizacion-malla-scott.pdf`: academic paper with formal motivation, mathematical formulation and analysis.
-- `docs/presentacion-optimizacion.pdf`: presentation slides for oral defense or class exposition.
+- `docs/paper-optimizacion-malla-scott.pdf`: research paper with formal motivation, mathematical formulation and analysis.
+- `docs/presentacion-optimizacion.pdf`: presentation slides summarizing the model, algorithm and computational results.
 
 ## Scientific Reference
 
@@ -136,15 +136,17 @@ The implementation is based on the explicit finite-difference approach discussed
 
 Marin-Sanchez et al. (2025). *Valuation of European call options for the Scott's stochastic volatility model: An explicit finite difference scheme*. Mathematics and Computers in Simulation, 236, 411-425.
 
-## Academic Scope
+## Scope
 
-This repository is intended for academic and educational use. It is not financial advice and should not be used as a production-grade derivatives pricing engine without independent validation, calibration and risk review.
+This repository is intended for research, reproducibility and technical reference. It is not financial advice and should not be used as a production-grade derivatives pricing engine without independent validation, calibration and risk review.
 
-## Author
+## Authors
 
-Sebastian Escobar  
-Academic project, university numerical optimization context.
+- Alejandro Navarro Torres
+- Felipe Ortega Pérez
+- Sebastián Escobar García
+- Cristhian David Montoya Zambrano
 
 ## License
 
-This project is released under the MIT License.
+The source code is released under the MIT License. The research documents are included for reference and citation of the study.
