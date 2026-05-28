@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Computational Grid Optimization for Scott Stochastic Volatility Model"
+message: "If you use this academic project, please cite it using this metadata."
+type: software
+authors:
+  - family-names: "Escobar"
+    given-names: "Sebastian"
+repository-code: "https://github.com/sescobarg/scott-volatility-grid-optimization"
+keywords:
+  - numerical optimization
+  - computational finance
+  - stochastic volatility
+  - finite differences
+  - coordinate descent
+  - Scott model
+license: MIT
